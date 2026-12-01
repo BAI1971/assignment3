@@ -1,11 +1,21 @@
 <!DOCTYPE html>
-<!-- 仓库根跳转页：GitHub Pages 打开根域名时自动进入提交目录（个人博客首页） -->
+<!-- 仓库根跳转页：GitHub Pages 打开根域名时自动进入提交目录（个人主页首页）
+     用 JS 跳转并保留查询参数（如 ?theme=light），保证分享链接也能带主题 -->
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <title>跳转中…</title>
-  <meta http-equiv="refresh" content="0; url=./2025106140%E7%99%BD%E5%90%8D%E7%9D%BF/index.html">
-  <style>body{background:#1c1a17;color:#f7f3ea;display:flex;align-items:center;justify-content:center;height:100vh;font-family:sans-serif;letter-spacing:.2em}</style>
+<meta charset="UTF-8">
+<title>白名睿 · 个人主页</title>
+<style>
+  body { background:#0b1016; color:#eaf2f8; display:flex; align-items:center;
+    justify-content:center; gap:12px; height:100vh; margin:0;
+    font-family:"Microsoft YaHei","PingFang SC",sans-serif;
+    letter-spacing:.16em; font-size:14px; }
+  a { color:#5ad1e6; }
+</style>
+<script>
+  location.replace('./2025106140%E7%99%BD%E5%90%8D%E7%9D%BF/index.html' + (location.search || ''));
+</script>
 </head>
-<body>正在进入「见字如面」个人博客… <a href="./2025106140白名睿/index.html">点击手动进入</a></body>
+<body>正在进入白名睿的个人主页…
+  <a href="./2025106140%E7%99%BD%E5%90%8D%E7%9D%BF/index.html">手动进入</a></body>
 </html>
