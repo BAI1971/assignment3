@@ -1,65 +1,55 @@
 <!DOCTYPE html>
 <!-- ============================================================
-     index01.html —— 《新媒体交互设计》第 3 次作业：传统方式个人博客
-     作者：白名睿（2025106140）西北大学新闻传播学院
-     结构：header 导航 → main 主体 → footer 页脚（语义化标签）
+     index01.html —— 《新媒体交互设计》作业 3：个人主页（传统方式）
+     作者：白名睿（2025106140） 西北大学新闻传播学院
+     结构：header 导航 / main 内容区 / aside 侧栏 / footer 页脚
+     说明：语义化 HTML + 手写 CSS + 原生 JS，无框架、无构建步骤
      ============================================================ -->
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="见字如面 · 全部文章归档与分类标签。">
-  <meta name="author" content="白名睿">
-  <meta property="og:title" content="归档">
-  <meta property="og:description" content="见字如面 · 全部文章归档与分类标签。">
-  <meta property="og:type" content="website">
-  <title>归档 · 见字如面</title>
-  <link rel="stylesheet" href="styles/layout.css">
-  <link rel="icon" type="image/png" href="images/logo.png">
-  <link rel="alternate" type="application/rss+xml" title="见字如面 RSS" href="feed.xml">
-  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="白名睿的完整履历：主持与播报、获奖荣誉、组织身份、游戏段位。">
+<title>履历成就 · 白名睿</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="stylesheet" href="styles/layout.css">
 </head>
-<body data-nav="archive">
-<header class="site-header">
-  <div class="bar">
-    <a class="brand" href="index.html">
-      <span class="seal">白</span>
-      <span class="txt"><b>见字如面</b><small>BAI MINGRUI · JOURNAL</small></span>
-    </a>
+<body>
+<header class="site-head">
+  <div class="in">
+    <a class="brand" href="index.html"><span class="brand-mark">白</span>
+      <span class="brand-txt">白名睿<small>BAI MINGRUI · NWU</small></span></a>
     <nav class="site-nav" aria-label="站内导航">
-      <a data-nav="home" href="index.html">首页</a>
-      <a data-nav="archive" href="index01.html">归档</a>
-      <a data-nav="tags" href="index01.html#tags">标签</a>
-      <a data-nav="about" href="index02.html">关于</a>
+      <a href="index.html" data-p="index">首页</a>
+      <a href="index01.html" data-p="index01">履历成就</a>
+      <a href="index02.html" data-p="index02">关于我</a>
+      <a href="index0101.html" data-p="index0101">话筒前</a>
     </nav>
-    <div class="header-tools">
-      <button class="icon-btn" id="themeToggle" type="button" aria-label="切换深色模式">&#9790;</button>
-    </div>
+    <div class="tools"><button class="tbtn" id="themeBtn" type="button" title="切换明暗主题">◐</button></div>
   </div>
 </header>
-
 <main class="wrap">
-  <section class="page-head">
-    <p class="kicker">ARCHIVE · 全部文章</p>
-    <h1>归档</h1>
-    <p>按时间倒序收录全部 6 篇文章。点分类按钮可以只看某一类，标签在首页侧栏，点一下就能筛。</p>
-  </section>
-  <section class="section-block">
-    <div class="filter-bar" id="catFilter"><button class="on" data-filter-cat="">全部</button><button data-filter-cat="课程笔记">课程笔记</button><button data-filter-cat="作品手记">作品手记</button><button data-filter-cat="校园现场">校园现场</button><button data-filter-cat="生活随笔">生活随笔</button></div>
-<section class="archive-group"><h2>2026 年 11 月</h2><div class="archive-item" data-cat="课程笔记"><span class="d">11.16</span><a class="t" href="index0106.html">用 Three.js 做一个会转的首页</a><span class="c">课程笔记</span></div><div class="archive-item" data-cat="作品手记"><span class="d">11.15</span><a class="t" href="index0105.html">红黑白三色：一次悬疑演示的设计笔记</a><span class="c">作品手记</span></div><div class="archive-item" data-cat="作品手记"><span class="d">11.12</span><a class="t" href="index0104.html">第一次让 AI 帮我做完一条视频</a><span class="c">作品手记</span></div><div class="archive-item" data-cat="生活随笔"><span class="d">11.08</span><a class="t" href="index0103.html">综合测评整理手记：把一年拆成几张表</a><span class="c">生活随笔</span></div></section><section class="archive-group"><h2>2026 年 10 月</h2><div class="archive-item" data-cat="课程笔记"><span class="d">10.22</span><a class="t" href="index0102.html">把《共产党宣言》讲成三分钟</a><span class="c">课程笔记</span></div></section><section class="archive-group"><h2>2026 年 9 月</h2><div class="archive-item" data-cat="校园现场"><span class="d">09.14</span><a class="t" href="index0101.html">推普周那天，我在现场写了一篇校园新闻</a><span class="c">校园现场</span></div></section>    <div class="widget" id="tags" style="margin-top:44px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px">
-      <h2 style="font-family:var(--serif);font-size:18px;letter-spacing:.12em;margin-bottom:14px">全部标签</h2>
-      <div class="tag-cloud"><a class="tag" href="index.html?tag=Three.js"># Three.js</a><a class="tag" href="index.html?tag=3D"># 3D</a><a class="tag" href="index.html?tag=前端"># 前端</a><a class="tag" href="index.html?tag=作业2"># 作业2</a><a class="tag" href="index.html?tag=视觉设计"># 视觉设计</a><a class="tag" href="index.html?tag=PPT"># PPT</a><a class="tag" href="index.html?tag=喜鹊谋杀案"># 喜鹊谋杀案</a><a class="tag" href="index.html?tag=作业4"># 作业4</a><a class="tag" href="index.html?tag=红楼梦"># 红楼梦</a><a class="tag" href="index.html?tag=剪映"># 剪映</a><a class="tag" href="index.html?tag=AI 工作流"># AI 工作流</a><a class="tag" href="index.html?tag=作业1"># 作业1</a><a class="tag" href="index.html?tag=综合测评"># 综合测评</a><a class="tag" href="index.html?tag=组织部"># 组织部</a><a class="tag" href="index.html?tag=归档"># 归档</a><a class="tag" href="index.html?tag=共产党宣言"># 共产党宣言</a><a class="tag" href="index.html?tag=课堂分享"># 课堂分享</a><a class="tag" href="index.html?tag=写作"># 写作</a><a class="tag" href="index.html?tag=推普周"># 推普周</a><a class="tag" href="index.html?tag=新闻写作"># 新闻写作</a><a class="tag" href="index.html?tag=志愿服务"># 志愿服务</a></div>
-    </div>
-  </section>
+  <div class="page-head">
+    <p class="eyebrow">01 / RECORD</p>
+    <h1>履历与成就</h1>
+    <p>按性质分成四组：话筒前的现场、比赛拿到的奖、现在所在的组织，以及游戏里的段位。
+      全部 18 条，点上面的按钮可以只看一类。</p>
+  </div>
+  <div class="filters" role="group" aria-label="按类别筛选">
+    <button type="button" data-f="all" class="on">全部 <span id="shownCount">18</span></button>
+    <button type="button" data-f="host">主持与现场</button>
+    <button type="button" data-f="award">获奖荣誉</button>
+    <button type="button" data-f="org">组织身份</button>
+    <button type="button" data-f="game">游戏战绩</button>
+  </div>
+  <div class="group" data-g="host"><div class="group-head"><svg class="gico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="11" y="4" width="10" height="15" rx="5"/><path d="M7 16a7 7 0 0 0 14 0M16 23v5M11 28h10"/></svg><h2>主持 · 播报 · 现场</h2><span class="cnt">8 ITEMS</span></div><div class="rows"><div class="row"><span class="n">01</span><div><p class="t">西北大学第九届校园舞蹈大赛</p><p class="d">校园舞蹈大赛</p></div><span class="tag">主持</span></div><div class="row"><span class="n">02</span><div><p class="t">西北大学第十届校舞会</p><p class="d">校舞会</p></div><span class="tag">主持</span></div><div class="row"><span class="n">03</span><div><p class="t">西北大学 2026 年毕业音乐会暨第三十六届十佳歌手大赛</p><p class="d">毕业音乐会 / 十佳歌手</p></div><span class="tag">主持</span></div><div class="row"><span class="n">04</span><div><p class="t">第七届陕西学校团干部素质能力大赛颁奖仪式</p><p class="d">省级赛事颁奖</p></div><span class="tag">主持</span></div><div class="row"><span class="n">05</span><div><p class="t">2026 年峡口红叶观赏季暨西北大学文化赋能乡村振兴文艺演出</p><p class="d">文化赋能乡村振兴</p></div><span class="tag">主持</span></div><div class="row"><span class="n">06</span><div><p class="t">西北大学 2026 年田径运动会</p><p class="d">比赛项目、比赛成绩与比赛通知播报</p></div><span class="tag">运动会播音员</span></div><div class="row"><span class="n">07</span><div><p class="t">西北大学唐诗文化传播研讨会</p><p class="d">朗诵稿件《唐时明月照我心》</p></div><span class="tag">朗诵</span></div><div class="row"><span class="n">08</span><div><p class="t">2026 年西咸新区“唐诗之都 文明有你”主题文明实践活动</p><p class="d">与新闻传播学院播音与主持艺术专业同学现场赏读《唐诗里的西咸》</p></div><span class="tag">现场赏读</span></div></div></div><div class="group" data-g="award"><div class="group-head"><svg class="gico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="18" r="7"/><path d="M11 4l5 7 5-7M16 11v7"/></svg><h2>获奖 · 荣誉</h2><span class="cnt">4 ITEMS</span></div><div class="rows"><div class="row"><span class="n">01</span><div><p class="t">第六届国际大学生配音大赛 · 影视赛道</p><p class="d">国家级</p></div><span class="tag">国家级一等奖</span></div><div class="row"><span class="n">02</span><div><p class="t">第九届“广播之声”艺术节 · 西安市级初赛</p><p class="d">市级</p></div><span class="tag">金奖</span></div><div class="row"><span class="n">03</span><div><p class="t">第八届丝路朗诵大会 · 陕西省总展演</p><p class="d">省级</p></div><span class="tag">二等奖</span></div><div class="row"><span class="n">04</span><div><p class="t">2025 年学生军训</p><p class="d">校级</p></div><span class="tag">“优秀参训学生”荣誉称号</span></div></div></div><div class="group" data-g="org"><div class="group-head"><svg class="gico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><circle cx="23" cy="13" r="3"/><path d="M4 26a8 8 0 0 1 16 0M19 26a6 6 0 0 1 9-5"/></svg><h2>组织 · 团队身份</h2><span class="cnt">3 ITEMS</span></div><div class="rows"><div class="row"><span class="n">01</span><div><p class="t">习语薪悟政治理论学习小组</p></div><span class="tag">组员兼组长</span></div><div class="row"><span class="n">02</span><div><p class="t">新闻传播学院第五期青马班</p></div><span class="tag">成员</span></div><div class="row"><span class="n">03</span><div><p class="t">西咸融媒新青年团队</p></div><span class="tag">成员</span></div></div></div><div class="group" data-g="game"><div class="group-head"><svg class="gico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h16v6a8 8 0 0 1-16 0zM8 9H4v3a5 5 0 0 0 5 5M24 9h4v3a5 5 0 0 1-5 5"/><path d="M16 20v5M11 27h10"/></svg><h2>游戏战绩</h2><span class="cnt">3 ITEMS</span></div><div class="rows"><div class="row"><span class="n">01</span><div><p class="t">CS2 · 完美平台</p><p class="d">counter-strike</p></div><span class="tag">S</span></div><div class="row"><span class="n">02</span><div><p class="t">三角洲行动 · S1</p><p class="d">delta force</p></div><span class="tag">战场统帅</span></div><div class="row"><span class="n">03</span><div><p class="t">三角洲行动 · S2</p><p class="d">delta force</p></div><span class="tag">三角洲巅峰</span></div></div></div>
 </main>
-
-<footer class="site-footer">
-  <div class="inner">
-    <span>© 2026 白名睿 · 西北大学新闻传播学院 · 见字如面</span>
-    <span><a href="index01.html">文章归档</a> &nbsp;/&nbsp; <a href="feed.xml">RSS 订阅</a> &nbsp;/&nbsp; <a href="https://bai1971.github.io/assignment2/" target="_blank" rel="noopener">3D 版首页</a></span>
+<footer class="site-foot">
+  <div class="wrap in">
+    <span>© 2026 白名睿 · 西北大学新闻传播学院 ·《新媒体交互设计》作业 3</span>
+    <span>STUDENT ID 2025106140 · <a href="https://bai1971.github.io/assignment2/" target="_blank" rel="noopener">3D 交互版 →</a></span>
   </div>
 </footer>
 <script src="scripts/main.js"></script>
-
 </body>
 </html>

@@ -1,227 +1,89 @@
 <!DOCTYPE html>
 <!-- ============================================================
-     index.html —— 《新媒体交互设计》第 3 次作业：传统方式个人博客
-     作者：白名睿（2025106140）西北大学新闻传播学院
-     结构：header 导航 → main 主体 → footer 页脚（语义化标签）
+     index.html —— 《新媒体交互设计》作业 3：个人主页（传统方式）
+     作者：白名睿（2025106140） 西北大学新闻传播学院
+     结构：header 导航 / main 内容区 / aside 侧栏 / footer 页脚
+     说明：语义化 HTML + 手写 CSS + 原生 JS，无框架、无构建步骤
      ============================================================ -->
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="白名睿的个人博客：课程笔记、作品手记、校园现场与生活随笔。">
-  <meta name="author" content="白名睿">
-  <meta property="og:title" content="首页">
-  <meta property="og:description" content="白名睿的个人博客：课程笔记、作品手记、校园现场与生活随笔。">
-  <meta property="og:type" content="website">
-  <title>首页 · 见字如面</title>
-  <link rel="stylesheet" href="styles/layout.css">
-  <link rel="icon" type="image/png" href="images/logo.png">
-  <link rel="alternate" type="application/rss+xml" title="见字如面 RSS" href="feed.xml">
-  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="白名睿的个人主页：爱好、主持与播报经历、获奖与游戏段位。">
+<title>个人主页 · 白名睿</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="stylesheet" href="styles/layout.css">
 </head>
-<body data-nav="home">
-<header class="site-header">
-  <div class="bar">
-    <a class="brand" href="index.html">
-      <span class="seal">白</span>
-      <span class="txt"><b>见字如面</b><small>BAI MINGRUI · JOURNAL</small></span>
-    </a>
+<body>
+<header class="site-head">
+  <div class="in">
+    <a class="brand" href="index.html"><span class="brand-mark">白</span>
+      <span class="brand-txt">白名睿<small>BAI MINGRUI · NWU</small></span></a>
     <nav class="site-nav" aria-label="站内导航">
-      <a data-nav="home" href="index.html">首页</a>
-      <a data-nav="archive" href="index01.html">归档</a>
-      <a data-nav="tags" href="index01.html#tags">标签</a>
-      <a data-nav="about" href="index02.html">关于</a>
+      <a href="index.html" data-p="index">首页</a>
+      <a href="index01.html" data-p="index01">履历成就</a>
+      <a href="index02.html" data-p="index02">关于我</a>
+      <a href="index0101.html" data-p="index0101">话筒前</a>
     </nav>
-    <div class="header-tools">
-      <button class="icon-btn" id="themeToggle" type="button" aria-label="切换深色模式">&#9790;</button>
-    </div>
+    <div class="tools"><button class="tbtn" id="themeBtn" type="button" title="切换明暗主题">◐</button></div>
   </div>
 </header>
-
-<main>
-  <!-- 博客刊头：站名 + 一句话简介 + 统计 -->
-  <section class="masthead">
-    <div class="wrap">
-      <p class="kicker">BAI MINGRUI'S JOURNAL · 见字如面</p>
-      <h1>写点<em>课堂内外</em>的事。</h1>
-      <p class="lede">我是白名睿，西北大学新闻传播学院 2025 级本科生。这里不放简历，只放文章：一次现场采访、一份改了四遍的分享稿、一条视频的诞生，还有那些做完之后才想明白的事。</p>
-      <div class="stats">
-        <div><b>6</b><span>篇文章</span></div>
-        <div><b>4</b><span>个分类</span></div>
-        <div><b>21</b><span>个标签</span></div>
-        <div><b>2026</b><span>持续更新</span></div>
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">PROFILE / 2025106140 // NORTHWEST UNIVERSITY</p>
+      <h1>白名睿<span class="dot">.</span></h1>
+      <p class="pinyin">BAI MINGRUI · XI'AN</p>
+      <p class="tagline">西北大学新闻传播学院本科生 · 院团委组织部</p>
+      <div class="chips"><span class="chip">新闻传播学院</span><span class="chip">2025106140</span><span class="chip">西安</span><span class="chip">主持 / 播报</span><span class="chip">配音 / 朗诵</span></div>
+      <p class="intro">平时爱骑行、打羽毛球、泡健身房，也打游戏——CS2 和三角洲行动都打到了高段位。
+        舞台上常拿话筒：校舞赛、毕业音乐会、十佳歌手大赛、运动会播报，都站过。
+        这里有我的爱好和做过的事，没别的多余内容。</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="index01.html">查看完整履历 →</a>
+        <a class="btn" href="index02.html">关于我</a>
       </div>
     </div>
+    <figure class="portrait">
+      <span class="frame" aria-hidden="true"></span>
+      <img src="images/portrait.png" alt="白名睿的形象照：战术装备风格虚拟形象">
+      <span class="scan" aria-hidden="true"></span>
+      <span class="p-label">// PORTRAIT · ID 2025106140</span>
+      <figcaption class="p-cap">AVATAR / 虚拟形象</figcaption>
+    </figure>
   </section>
 
-  <!-- 主体：左侧文章流 + 右侧侧栏 -->
-  <div class="wrap layout">
-    <div class="stream">
-      <div class="stream-head">
-        <h2>最新文章</h2>
-        <span class="tip" id="filterTip">共 6 篇文章</span>
-      </div>
-      <div id="postList">
-      <article class="post-card featured reveal" data-tags="Three.js|3D|前端|作业2" data-cat="课程笔记">
-        <span class="pin">置顶 · LATEST</span>
-        <div>
-          <div class="meta">
-            <span class="cat">课程笔记</span>
-            <span>2026 年 11 月 16 日</span>
-            <span>· 约 6 分钟</span>
-          </div>
-          <h3><a href="index0106.html">用 Three.js 做一个会转的首页</a></h3>
-          <p class="excerpt">没有模型、没有人物，只有六个漂浮的几何体、一圈发光轨道和随板块切换的四种颜色。记录一下这个 3D 首页是怎么搭起来的，以及我为什么最后决定不放人像。</p>
-          <div class="foot">
-            <div class="tags"><a class="tag" href="index01.html#tags" data-filter-tag="Three.js"># Three.js</a><a class="tag" href="index01.html#tags" data-filter-tag="3D"># 3D</a><a class="tag" href="index01.html#tags" data-filter-tag="前端"># 前端</a></div>
-            <a class="readmore" href="index0106.html">阅读全文 →</a>
-          </div>
-        </div>
-        <a class="thumb" href="index0106.html" aria-label="用 Three.js 做一个会转的首页 封面">
-          <img src="images/cover-06.jpg" alt="用 Three.js 做一个会转的首页 文章封面" loading="lazy">
-        </a>
-      </article>
-      <article class="post-card  reveal" data-tags="视觉设计|PPT|喜鹊谋杀案|作业4" data-cat="作品手记">
-        
-        <div>
-          <div class="meta">
-            <span class="cat">作品手记</span>
-            <span>2026 年 11 月 15 日</span>
-            <span>· 约 5 分钟</span>
-          </div>
-          <h3><a href="index0105.html">红黑白三色：一次悬疑演示的设计笔记</a></h3>
-          <p class="excerpt">从《喜鹊谋杀案》的美学里借了红落日、剪影和倒数彩蛋，做成 8 页横向幻灯片。这里记一下配色、转场和那些反复返工的排版细节。</p>
-          <div class="foot">
-            <div class="tags"><a class="tag" href="index01.html#tags" data-filter-tag="视觉设计"># 视觉设计</a><a class="tag" href="index01.html#tags" data-filter-tag="PPT"># PPT</a><a class="tag" href="index01.html#tags" data-filter-tag="喜鹊谋杀案"># 喜鹊谋杀案</a></div>
-            <a class="readmore" href="index0105.html">阅读全文 →</a>
-          </div>
-        </div>
-        <a class="thumb" href="index0105.html" aria-label="红黑白三色：一次悬疑演示的设计笔记 封面">
-          <img src="images/cover-05.jpg" alt="红黑白三色：一次悬疑演示的设计笔记 文章封面" loading="lazy">
-        </a>
-      </article>
-      <article class="post-card  reveal" data-tags="红楼梦|剪映|AI 工作流|作业1" data-cat="作品手记">
-        
-        <div>
-          <div class="meta">
-            <span class="cat">作品手记</span>
-            <span>2026 年 11 月 12 日</span>
-            <span>· 约 7 分钟</span>
-          </div>
-          <h3><a href="index0104.html">第一次让 AI 帮我做完一条视频</a></h3>
-          <p class="excerpt">装技能包、写「百万剪辑师」提示词、生成草稿、导出成片。中间遇到仓库失效、路径报错、导出分支没写完，逐个啃下来。</p>
-          <div class="foot">
-            <div class="tags"><a class="tag" href="index01.html#tags" data-filter-tag="红楼梦"># 红楼梦</a><a class="tag" href="index01.html#tags" data-filter-tag="剪映"># 剪映</a><a class="tag" href="index01.html#tags" data-filter-tag="AI 工作流"># AI 工作流</a></div>
-            <a class="readmore" href="index0104.html">阅读全文 →</a>
-          </div>
-        </div>
-        <a class="thumb" href="index0104.html" aria-label="第一次让 AI 帮我做完一条视频 封面">
-          <img src="images/cover-04.jpg" alt="第一次让 AI 帮我做完一条视频 文章封面" loading="lazy">
-        </a>
-      </article>
-      <article class="post-card  reveal" data-tags="综合测评|组织部|归档" data-cat="生活随笔">
-        
-        <div>
-          <div class="meta">
-            <span class="cat">生活随笔</span>
-            <span>2026 年 11 月 8 日</span>
-            <span>· 约 5 分钟</span>
-          </div>
-          <h3><a href="index0103.html">综合测评整理手记：把一年拆成几张表</a></h3>
-          <p class="excerpt">创新能力、社会责任、组织管理、个人特长、个性化-其他……每个模块怎么归、证明放哪、材料不齐怎么办，写点实操层面的经验。</p>
-          <div class="foot">
-            <div class="tags"><a class="tag" href="index01.html#tags" data-filter-tag="综合测评"># 综合测评</a><a class="tag" href="index01.html#tags" data-filter-tag="组织部"># 组织部</a><a class="tag" href="index01.html#tags" data-filter-tag="归档"># 归档</a></div>
-            <a class="readmore" href="index0103.html">阅读全文 →</a>
-          </div>
-        </div>
-        <a class="thumb" href="index0103.html" aria-label="综合测评整理手记：把一年拆成几张表 封面">
-          <img src="images/cover-03.jpg" alt="综合测评整理手记：把一年拆成几张表 文章封面" loading="lazy">
-        </a>
-      </article>
-      <article class="post-card  reveal" data-tags="共产党宣言|课堂分享|写作" data-cat="课程笔记">
-        
-        <div>
-          <div class="meta">
-            <span class="cat">课程笔记</span>
-            <span>2026 年 10 月 22 日</span>
-            <span>· 约 4 分钟</span>
-          </div>
-          <h3><a href="index0102.html">把《共产党宣言》讲成三分钟</a></h3>
-          <p class="excerpt">老师要求「具体、口语化、易理解」。从书面长句到能直接念出来，中间反复压缩了好几轮，先课堂讲，再交纸质打印稿。</p>
-          <div class="foot">
-            <div class="tags"><a class="tag" href="index01.html#tags" data-filter-tag="共产党宣言"># 共产党宣言</a><a class="tag" href="index01.html#tags" data-filter-tag="课堂分享"># 课堂分享</a><a class="tag" href="index01.html#tags" data-filter-tag="写作"># 写作</a></div>
-            <a class="readmore" href="index0102.html">阅读全文 →</a>
-          </div>
-        </div>
-        <a class="thumb" href="index0102.html" aria-label="把《共产党宣言》讲成三分钟 封面">
-          <img src="images/cover-02.jpg" alt="把《共产党宣言》讲成三分钟 文章封面" loading="lazy">
-        </a>
-      </article>
-      <article class="post-card  reveal" data-tags="推普周|新闻写作|志愿服务" data-cat="校园现场">
-        
-        <div>
-          <div class="meta">
-            <span class="cat">校园现场</span>
-            <span>2026 年 9 月 14 日</span>
-            <span>· 约 5 分钟</span>
-          </div>
-          <h3><a href="index0101.html">推普周那天，我在现场写了一篇校园新闻</a></h3>
-          <p class="excerpt">从现场记录、采访到成稿，再到给总结报告排版、把 12 项附件对齐。记一次完整的新闻写作课后练笔。</p>
-          <div class="foot">
-            <div class="tags"><a class="tag" href="index01.html#tags" data-filter-tag="推普周"># 推普周</a><a class="tag" href="index01.html#tags" data-filter-tag="新闻写作"># 新闻写作</a><a class="tag" href="index01.html#tags" data-filter-tag="志愿服务"># 志愿服务</a></div>
-            <a class="readmore" href="index0101.html">阅读全文 →</a>
-          </div>
-        </div>
-        <a class="thumb" href="index0101.html" aria-label="推普周那天，我在现场写了一篇校园新闻 封面">
-          <img src="images/cover-01.jpg" alt="推普周那天，我在现场写了一篇校园新闻 文章封面" loading="lazy">
-        </a>
-      </article>
-      </div>
-      <p style="margin-top:8px;text-align:center"><a class="btn" href="index01.html">查看全部归档 →</a></p>
-    </div>
-      <aside class="sidebar" aria-label="博客侧栏">
-        <!-- 关于作者小卡 -->
-        <section class="widget">
-          <h2>关于我</h2>
-          <div class="about-mini">
-            <span class="stamp">白名睿印</span>
-            <p><b>白名睿</b><br>西北大学新闻传播学院 2025 级本科生，院团委组织部干事。</p>
-          </div>
-          <p>爱剪片子、写稿子、折腾 AI 工具。这里记课堂内外的事。</p>
-          <p style="margin-top:12px"><a href="index02.html">了解更多 →</a></p>
-        </section>
-        <!-- 分类 -->
-        <section class="widget">
-          <h2>分类</h2>
-          <div class="line-list"><a href="index01.html?cat=课程笔记"><span>课程笔记</span><span>2 篇</span></a><a href="index01.html?cat=作品手记"><span>作品手记</span><span>2 篇</span></a><a href="index01.html?cat=校园现场"><span>校园现场</span><span>1 篇</span></a><a href="index01.html?cat=生活随笔"><span>生活随笔</span><span>1 篇</span></a></div>
-        </section>
-        <!-- 标签云（点击可在首页筛选文章） -->
-        <section class="widget" id="tags">
-          <h2>标签</h2>
-          <div class="tag-cloud"><button class="tag" data-filter-tag="Three.js"># Three.js</button><button class="tag" data-filter-tag="3D"># 3D</button><button class="tag" data-filter-tag="前端"># 前端</button><button class="tag" data-filter-tag="作业2"># 作业2</button><button class="tag" data-filter-tag="视觉设计"># 视觉设计</button><button class="tag" data-filter-tag="PPT"># PPT</button><button class="tag" data-filter-tag="喜鹊谋杀案"># 喜鹊谋杀案</button><button class="tag" data-filter-tag="作业4"># 作业4</button><button class="tag" data-filter-tag="红楼梦"># 红楼梦</button><button class="tag" data-filter-tag="剪映"># 剪映</button><button class="tag" data-filter-tag="AI 工作流"># AI 工作流</button><button class="tag" data-filter-tag="作业1"># 作业1</button><button class="tag" data-filter-tag="综合测评"># 综合测评</button><button class="tag" data-filter-tag="组织部"># 组织部</button></div>
-        </section>
-        <!-- 按月归档 -->
-        <section class="widget">
-          <h2>归档</h2>
-          <div class="line-list"><a href="index01.html"><span>2026 年 11 月</span><span>4 篇</span></a><a href="index01.html"><span>2026 年 10 月</span><span>1 篇</span></a><a href="index01.html"><span>2026 年 9 月</span><span>1 篇</span></a></div>
-        </section>
-        <!-- 订阅 -->
-        <section class="widget">
-          <h2>订阅</h2>
-          <p>用 RSS 阅读器订阅，更新会自动送达。本站纯静态手写，无追踪脚本。</p>
-          <a class="rss-link" href="feed.xml">feed.xml →</a>
-        </section>
-      </aside>
-  </div>
-</main>
+  <section class="stats" aria-label="概览数字">
+    <div class="stat"><div class="num"><span data-count="8">8</span><em>场</em></div><div class="lb">主持 / 播报 / 现场</div></div>
+    <div class="stat"><div class="num"><span data-count="4">4</span><em>项</em></div><div class="lb">国家级、省市级获奖</div></div>
+    <div class="stat"><div class="num"><span data-count="3">3</span><em>个</em></div><div class="lb">组织与团队身份</div></div>
+    <div class="stat"><div class="num"><span data-count="3">3</span><em>个</em></div><div class="lb">游戏高段位</div></div>
+  </section>
 
-<footer class="site-footer">
-  <div class="inner">
-    <span>© 2026 白名睿 · 西北大学新闻传播学院 · 见字如面</span>
-    <span><a href="index01.html">文章归档</a> &nbsp;/&nbsp; <a href="feed.xml">RSS 订阅</a> &nbsp;/&nbsp; <a href="https://bai1971.github.io/assignment2/" target="_blank" rel="noopener">3D 版首页</a></span>
+  <section class="section" id="hobbies">
+    <div class="sec-head"><div><span class="idx">01 / HOBBIES</span><h2>平时在做什么</h2></div>
+      <a class="more" href="index02.html">展开聊聊 →</a></div>
+    <div class="hobby-grid"><article class="hobby"><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="17" r="4"/><circle cx="24" cy="17" r="4"/><path d="M8 17l5-9h5l4 9M13 8h6M18 8l3 9M6 8h5"/></svg><h3>骑行</h3><p class="en">CYCLING</p><p>周末把路线拉长一点，风灌进耳朵的时候脑子最空。</p></article><article class="hobby"><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6c4 3 6 7 6 11l-7 3-8-8 3-7z"/><path d="M11 12l7 7M8 20l4-4M6 24l3-3"/><path d="M20 6l-8 8M20 6l4 4M20 6l-3 5"/></svg><h3>羽毛球</h3><p class="en">BADMINTON</p><p>约得上人就能打一晚上，输赢都算数。</p></article><article class="hobby"><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v8M8 10v12M24 10v12M28 12v8M8 16h16"/><path d="M2 14h2M28 14h2"/></svg><h3>健身</h3><p class="en">TRAINING</p><p>不追求练得多狠，只把状态维持在能扛事的水平。</p></article><article class="hobby"><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 10h14a5 5 0 0 1 5 5l1 7a3 3 0 0 1-5 2l-3-3H11l-3 3a3 3 0 0 1-5-2l1-7a5 5 0 0 1 5-5z"/><path d="M9 15v5M7 17.5h4M21 16h.01M24 19h.01"/></svg><h3>玩游戏</h3><p class="en">GAMING</p><p>CS2 和三角洲行动，打到段位才算数。</p></article></div>
+  </section>
+
+  <section class="section" id="highlights">
+    <div class="sec-head"><div><span class="idx">02 / HIGHLIGHTS</span><h2>几件拿得出手的事</h2></div>
+      <a class="more" href="index01.html">全部 18 条 →</a></div>
+    <div class="hl-grid"><article class="hl"><span class="no">01</span><div><h3>第六届国际大学生配音大赛 · 影视赛道</h3><p class="meta">国家级一等奖</p><span class="badge-mini">国家级</span></div></article><article class="hl"><span class="no">02</span><div><h3>第九届“广播之声”艺术节 · 西安市级初赛</h3><p class="meta">金奖</p><span class="badge-mini">市级</span></div></article><article class="hl"><span class="no">03</span><div><h3>第八届丝路朗诵大会 · 陕西省总展演</h3><p class="meta">二等奖</p><span class="badge-mini">省级</span></div></article><article class="hl"><span class="no">04</span><div><h3>西北大学 2026 年毕业音乐会暨第三十六届十佳歌手大赛</h3><p class="meta">担任主持</p><span class="badge-mini">舞台</span></div></article></div>
+  </section>
+
+  <section class="section" id="games">
+    <div class="sec-head"><div><span class="idx">03 / GAMING</span><h2>游戏段位</h2></div>
+      <span class="note">PLAY TO WIN</span></div>
+    <div class="rank-grid"><div class="rank"><svg class="g-ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h16v6a8 8 0 0 1-16 0zM8 9H4v3a5 5 0 0 0 5 5M24 9h4v3a5 5 0 0 1-5 5"/><path d="M16 20v5M11 27h10"/></svg><p class="game">CS2 · 完美平台</p><p class="tier">S</p><p class="sub">counter-strike</p></div><div class="rank"><svg class="g-ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h16v6a8 8 0 0 1-16 0zM8 9H4v3a5 5 0 0 0 5 5M24 9h4v3a5 5 0 0 1-5 5"/><path d="M16 20v5M11 27h10"/></svg><p class="game">三角洲行动 · S1</p><p class="tier">战场统帅</p><p class="sub">delta force</p></div><div class="rank"><svg class="g-ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h16v6a8 8 0 0 1-16 0zM8 9H4v3a5 5 0 0 0 5 5M24 9h4v3a5 5 0 0 1-5 5"/><path d="M16 20v5M11 27h10"/></svg><p class="game">三角洲行动 · S2</p><p class="tier">三角洲巅峰</p><p class="sub">delta force</p></div></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap in">
+    <span>© 2026 白名睿 · 西北大学新闻传播学院 ·《新媒体交互设计》作业 3</span>
+    <span>STUDENT ID 2025106140 · <a href="https://bai1971.github.io/assignment2/" target="_blank" rel="noopener">3D 交互版 →</a></span>
   </div>
 </footer>
 <script src="scripts/main.js"></script>
-
 </body>
 </html>

@@ -1,102 +1,86 @@
 <!DOCTYPE html>
 <!-- ============================================================
-     index02.html —— 《新媒体交互设计》第 3 次作业：传统方式个人博客
-     作者：白名睿（2025106140）西北大学新闻传播学院
-     结构：header 导航 → main 主体 → footer 页脚（语义化标签）
+     index02.html —— 《新媒体交互设计》作业 3：个人主页（传统方式）
+     作者：白名睿（2025106140） 西北大学新闻传播学院
+     结构：header 导航 / main 内容区 / aside 侧栏 / footer 页脚
+     说明：语义化 HTML + 手写 CSS + 原生 JS，无框架、无构建步骤
      ============================================================ -->
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="关于白名睿与「见字如面」这个博客。">
-  <meta name="author" content="白名睿">
-  <meta property="og:title" content="关于">
-  <meta property="og:description" content="关于白名睿与「见字如面」这个博客。">
-  <meta property="og:type" content="website">
-  <title>关于 · 见字如面</title>
-  <link rel="stylesheet" href="styles/layout.css">
-  <link rel="icon" type="image/png" href="images/logo.png">
-  <link rel="alternate" type="application/rss+xml" title="见字如面 RSS" href="feed.xml">
-  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="白名睿的自述、基本信息与四项爱好。">
+<title>关于我 · 白名睿</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="stylesheet" href="styles/layout.css">
 </head>
-<body data-nav="about">
-<header class="site-header">
-  <div class="bar">
-    <a class="brand" href="index.html">
-      <span class="seal">白</span>
-      <span class="txt"><b>见字如面</b><small>BAI MINGRUI · JOURNAL</small></span>
-    </a>
+<body>
+<header class="site-head">
+  <div class="in">
+    <a class="brand" href="index.html"><span class="brand-mark">白</span>
+      <span class="brand-txt">白名睿<small>BAI MINGRUI · NWU</small></span></a>
     <nav class="site-nav" aria-label="站内导航">
-      <a data-nav="home" href="index.html">首页</a>
-      <a data-nav="archive" href="index01.html">归档</a>
-      <a data-nav="tags" href="index01.html#tags">标签</a>
-      <a data-nav="about" href="index02.html">关于</a>
+      <a href="index.html" data-p="index">首页</a>
+      <a href="index01.html" data-p="index01">履历成就</a>
+      <a href="index02.html" data-p="index02">关于我</a>
+      <a href="index0101.html" data-p="index0101">话筒前</a>
     </nav>
-    <div class="header-tools">
-      <button class="icon-btn" id="themeToggle" type="button" aria-label="切换深色模式">&#9790;</button>
-    </div>
+    <div class="tools"><button class="tbtn" id="themeBtn" type="button" title="切换明暗主题">◐</button></div>
   </div>
 </header>
-
 <main class="wrap">
-  <section class="page-head">
-    <p class="kicker">ABOUT · 关于</p>
-    <h1>关于我和这个博客</h1>
-    <p>一个新闻传播学院学生的自留地。写课程里学到的、现场看到的、还有做完之后才想明白的。</p>
-  </section>
+  <div class="page-head">
+    <p class="eyebrow">02 / ABOUT</p>
+    <h1>关于我</h1>
+    <p>西北大学新闻传播学院本科生，学号 2025106140，长安校区。
+      在院团委组织部待了一年，课表之外的时间基本分给三件事：话筒、运动、游戏。</p>
+  </div>
   <div class="about-grid">
-    <div>
-      <article class="prose" style="padding-top:0;max-width:none">
-        <h2 style="margin-top:0">为什么开这个博客</h2>
-        <p>一开始是为了交作业：第 3 次作业要求用传统方式做一个个人主页。但我不太想做成一份挂在网上的简历——奖项列一排、技能条拉满，看完什么也留不下。</p>
-        <p>所以改成了博客。文章流、分类、标签、归档、关于，加上一个能切换的暗色模式。内容全部是真事：推普周现场写的新闻稿、被压缩到三分钟的《共产党宣言》分享稿、整理了一整年的综合测评材料、用 AI 做完的第一条视频、红黑白三色的悬疑演示，还有那个把人物立牌删掉之后才顺眼的 3D 首页。</p>
-        <blockquote>「比起被看见，我更在意有没有把事情说清楚。」</blockquote>
-        <p>技术上没有用任何框架：语义化 HTML、手写 CSS、原生 JS，加上一个 RSS 和站点地图。文章封面也是自己用脚本画的，纸感底色配印章红，跟整站一个调子。</p>
-
-        <h2>教育与经历</h2>
-        <div class="timeline">
-          <div class="item reveal"><p class="when">2025.09 — 至今</p><h3>西北大学 · 新闻传播学院</h3><p>本科在读，学号 2025106140，长安校区。主修新闻传播类课程，课余做校园媒体实践与新媒体创作。</p></div>
-          <div class="item reveal"><p class="when">2025.10 — 至今</p><h3>院团委组织部 · 干事</h3><p>参与学院共青团组织工作，负责活动会务、材料整理与评奖评优协助，任职满一年。</p></div>
-          <div class="item reveal"><p class="when">2026 暑期</p><h3>「三下乡」社会实践</h3><p>随队开展暑期社会实践，参与调研记录与宣传推送。</p></div>
-          <div class="item reveal"><p class="when">2026.09 / 11</p><h3>推普周 · 志愿服务 / 校园新闻练笔</h3><p>现场引导与活动记录，并把现场写成了一篇校园消息。</p></div>
-        </div>
-
-        <h2>工具箱</h2>
-        <div class="skills">
-          <div class="skill reveal"><div class="name"><span>视频剪辑 / AI 工具链</span><span>85%</span></div><div class="bar"><i style="--pct:85%"></i></div></div>
-          <div class="skill reveal"><div class="name"><span>演示与视觉设计</span><span>80%</span></div><div class="bar"><i style="--pct:80%"></i></div></div>
-          <div class="skill reveal"><div class="name"><span>新闻写作与文案</span><span>82%</span></div><div class="bar"><i style="--pct:82%"></i></div></div>
-          <div class="skill reveal"><div class="name"><span>摄影</span><span>70%</span></div><div class="bar"><i style="--pct:70%"></i></div></div>
-          <div class="skill reveal"><div class="name"><span>HTML / CSS（在进阶中）</span><span>60%</span></div><div class="bar"><i style="--pct:60%"></i></div></div>
-        </div>
-        <p style="margin-top:30px"><a class="btn solid" href="index.html">← 回去读文章</a> <a class="btn" href="index01.html">看归档</a></p>
-      </article>
+    <div class="prose">
+      <h2>现在在做什么</h2>
+      <p>主持和朗诵是专业里练出来的活儿：从校园舞蹈大赛、校舞会到毕业音乐会和十佳歌手大赛，
+        也当过校田径运动会的播音员，念比赛项目、成绩和通知。唐诗主题的活动里，
+        朗诵过《唐时明月照我心》，也和播音与主持艺术专业的同学一起现场赏读《唐诗里的西咸》。</p>
+      <p>比赛方面拿过第六届国际大学生配音大赛影视赛道国家级一等奖、
+        第九届“广播之声”艺术节西安市级初赛金奖、第八届丝路朗诵大会陕西省总展演二等奖，
+        军训时评上了“优秀参训学生”。</p>
+      <p>现在是习语薪悟政治理论学习小组组员兼组长、新闻传播学院第五期青马班成员，
+        也在西咸融媒新青年团队里。</p>
+      <h2>爱好</h2>
+      <div class="hobby-lines"><div class="hobby-line"><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="17" r="4"/><circle cx="24" cy="17" r="4"/><path d="M8 17l5-9h5l4 9M13 8h6M18 8l3 9M6 8h5"/></svg><div><b>骑行 <span style="font:10px var(--mono);color:var(--dim)">CYCLING</span></b><p>周末把路线拉长一点，风灌进耳朵的时候脑子最空。</p></div></div><div class="hobby-line"><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6c4 3 6 7 6 11l-7 3-8-8 3-7z"/><path d="M11 12l7 7M8 20l4-4M6 24l3-3"/><path d="M20 6l-8 8M20 6l4 4M20 6l-3 5"/></svg><div><b>羽毛球 <span style="font:10px var(--mono);color:var(--dim)">BADMINTON</span></b><p>约得上人就能打一晚上，输赢都算数。</p></div></div><div class="hobby-line"><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v8M8 10v12M24 10v12M28 12v8M8 16h16"/><path d="M2 14h2M28 14h2"/></svg><div><b>健身 <span style="font:10px var(--mono);color:var(--dim)">TRAINING</span></b><p>不追求练得多狠，只把状态维持在能扛事的水平。</p></div></div><div class="hobby-line"><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 10h14a5 5 0 0 1 5 5l1 7a3 3 0 0 1-5 2l-3-3H11l-3 3a3 3 0 0 1-5-2l1-7a5 5 0 0 1 5-5z"/><path d="M9 15v5M7 17.5h4M21 16h.01M24 19h.01"/></svg><div><b>玩游戏 <span style="font:10px var(--mono);color:var(--dim)">GAMING</span></b><p>CS2 和三角洲行动，打到段位才算数。</p></div></div></div>
+      <h2>关于这个形象</h2>
+      <p>主页上用的是游戏风格的虚拟形象，不是证件照。玩游戏是我日常的一部分，
+        所以放一个自己喜欢的角色形象比放正装照更贴合我。</p>
     </div>
-    <aside>
-      <div class="about-card">
-        <div class="vname">白名睿</div><br>
-        <span class="stamp">白名睿印</span>
-        <p>西北大学 · 新闻传播学院<br>2025 级本科生 · 长安校区</p>
+    <aside aria-label="基本信息">
+      <figure class="portrait" style="margin-bottom:18px">
+        <span class="frame" aria-hidden="true"></span>
+        <img src="images/portrait.png" alt="白名睿的虚拟形象照">
+        <span class="scan" aria-hidden="true"></span>
+        <span class="p-label">// ID 2025106140</span>
+      </figure>
+      <div class="info-card">
+        <h3>BASIC INFO / 基本信息</h3>
+        <dl>
+          <dt>姓名</dt><dd>白名睿</dd>
+          <dt>学号</dt><dd>2025106140</dd>
+          <dt>院校</dt><dd>西北大学 · 新闻传播学院</dd>
+          <dt>校区</dt><dd>长安校区</dd>
+          <dt>城市</dt><dd>西安</dd>
+          <dt>组织</dt><dd>院团委组织部（任职满一年）</dd>
+        </dl>
       </div>
-      <div class="widget" style="margin-top:22px">
-        <h2>别处也能找到我</h2>
-        <div class="line-list">
-          <a href="https://bai1971.github.io/assignment2/" target="_blank" rel="noopener"><span>3D 交互版首页</span><span>作业 2</span></a>
-          <a href="https://bai1971.github.io/assignment4/" target="_blank" rel="noopener"><span>悬疑主题演示</span><span>作业 4</span></a>
-          <a href="feed.xml"><span>RSS 订阅</span><span>XML</span></a>
-        </div>
-      </div>
+      <p class="side-note">话筒前是常态，运动场和屏幕前也不肯认输。
+        把该做的事做完，把想玩的事玩明白。</p>
     </aside>
   </div>
 </main>
-
-<footer class="site-footer">
-  <div class="inner">
-    <span>© 2026 白名睿 · 西北大学新闻传播学院 · 见字如面</span>
-    <span><a href="index01.html">文章归档</a> &nbsp;/&nbsp; <a href="feed.xml">RSS 订阅</a> &nbsp;/&nbsp; <a href="https://bai1971.github.io/assignment2/" target="_blank" rel="noopener">3D 版首页</a></span>
+<footer class="site-foot">
+  <div class="wrap in">
+    <span>© 2026 白名睿 · 西北大学新闻传播学院 ·《新媒体交互设计》作业 3</span>
+    <span>STUDENT ID 2025106140 · <a href="https://bai1971.github.io/assignment2/" target="_blank" rel="noopener">3D 交互版 →</a></span>
   </div>
 </footer>
 <script src="scripts/main.js"></script>
-
 </body>
 </html>

@@ -1,94 +1,49 @@
 <!DOCTYPE html>
 <!-- ============================================================
-     index0101.html —— 《新媒体交互设计》第 3 次作业：传统方式个人博客
-     作者：白名睿（2025106140）西北大学新闻传播学院
-     结构：header 导航 → main 主体 → footer 页脚（语义化标签）
+     index0101.html —— 《新媒体交互设计》作业 3：个人主页（传统方式）
+     作者：白名睿（2025106140） 西北大学新闻传播学院
+     结构：header 导航 / main 内容区 / aside 侧栏 / footer 页脚
+     说明：语义化 HTML + 手写 CSS + 原生 JS，无框架、无构建步骤
      ============================================================ -->
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="从现场记录、采访到成稿，再到给总结报告排版、把 12 项附件对齐。记一次完整的新闻写作课后练笔。">
-  <meta name="author" content="白名睿">
-  <meta property="og:title" content="推普周那天，我在现场写了一篇校园新闻">
-  <meta property="og:description" content="从现场记录、采访到成稿，再到给总结报告排版、把 12 项附件对齐。记一次完整的新闻写作课后练笔。">
-  <meta property="og:type" content="website">
-  <title>推普周那天，我在现场写了一篇校园新闻 · 见字如面</title>
-  <link rel="stylesheet" href="styles/layout.css">
-  <link rel="icon" type="image/png" href="images/logo.png">
-  <link rel="alternate" type="application/rss+xml" title="见字如面 RSS" href="feed.xml">
-  <meta property="og:image" content="https://bai1971.github.io/assignment3/2025106140%E7%99%BD%E5%90%8D%E7%9D%BF/images/cover-01.jpg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="白名睿的主持、播报与朗诵现场经历。">
+<title>话筒前 · 白名睿</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="stylesheet" href="styles/layout.css">
 </head>
-<body data-nav="home">
-<header class="site-header">
-  <div class="bar">
-    <a class="brand" href="index.html">
-      <span class="seal">白</span>
-      <span class="txt"><b>见字如面</b><small>BAI MINGRUI · JOURNAL</small></span>
-    </a>
+<body>
+<header class="site-head">
+  <div class="in">
+    <a class="brand" href="index.html"><span class="brand-mark">白</span>
+      <span class="brand-txt">白名睿<small>BAI MINGRUI · NWU</small></span></a>
     <nav class="site-nav" aria-label="站内导航">
-      <a data-nav="home" href="index.html">首页</a>
-      <a data-nav="archive" href="index01.html">归档</a>
-      <a data-nav="tags" href="index01.html#tags">标签</a>
-      <a data-nav="about" href="index02.html">关于</a>
+      <a href="index.html" data-p="index">首页</a>
+      <a href="index01.html" data-p="index01">履历成就</a>
+      <a href="index02.html" data-p="index02">关于我</a>
+      <a href="index0101.html" data-p="index0101">话筒前</a>
     </nav>
-    <div class="header-tools">
-      <button class="icon-btn" id="themeToggle" type="button" aria-label="切换深色模式">&#9790;</button>
-    </div>
+    <div class="tools"><button class="tbtn" id="themeBtn" type="button" title="切换明暗主题">◐</button></div>
   </div>
 </header>
-
-<div id="progress"></div>
 <main class="wrap">
-  <nav class="breadcrumb" aria-label="面包屑导航">
-    <a href="index.html">首页</a> / <a href="index01.html?cat=校园现场">校园现场</a> / 正文
-  </nav>
-  <article>
-    <header class="post-head">
-      <p class="kicker">NO. 01 · 校园现场</p>
-      <h1>推普周那天，我在现场写了一篇校园新闻</h1>
-      <p class="deck">上午在活动现场做引导，下午把看到的东西写成一篇消息。这两件事之间的距离，比想象中短。</p>
-      <div class="meta-line">
-        <span>2026 年 9 月 14 日</span><span>约 5 分钟</span><span>白名睿</span>
-      </div>
-    </header>
-    <figure class="cover-hero"><img src="images/cover-01.jpg" alt="推普周那天，我在现场写了一篇校园新闻 封面图"></figure>
-    <div class="prose">
-
-        <p>推普周那几天，我同时在做两件事：志愿服务的现场引导，和一门课的校园新闻写作练笔。后来发现，把它们当成一件事反而更顺——<strong>现场本身就是采访。</strong></p>
-
-        <h2>先在现场把细节记下来</h2>
-        <p>那天负责引导和记录，手里一直攥着手机备忘录。我没急着写「活动圆满开展」，而是先记具体的东西：横幅挂在哪、咨询台前排了几个人、有同学拿着绕口令的卡片练了三遍、志愿者怎么给一位老师解释普通话水平测试的流程。</p>
-        <p>这些细节后来全用上了。消息写作课上老师反复强调，导语里不要先下结论，先让人看见现场。写的时候我才真正明白这句话的意思。</p>
-        <blockquote>「新闻不是给活动写评语，是把现场搬给没来的人看。」</blockquote>
-
-        <h2>从练笔到总结报告</h2>
-        <p>成稿在线提交之后，还有一份总结报告要交：正文加 12 项附件。这一部分花的功夫不比写稿少——标题层级、行距、页码、附件编号，以及每项材料对应的位置，都要能让人一眼找到。</p>
-        <ul>
-          <li>附件按正文提到的顺序编号，不另起一套；</li>
-          <li>图片统一宽度、统一说明格式，不忽大忽小；</li>
-          <li>终稿先导出一份通读，再回头调排版，避免只盯着屏幕看。</li>
-        </ul>
-        <p>做完整套流程最直观的感受是：写作和排版不是先后两道工序，它们一起决定读者能不能读下去。稿子写得再清楚，如果附件乱成一团，交付效果照样打折。</p>
-            </div>
-    <footer class="post-foot">
-      <div class="tags"><a class="tag" href="index.html?tag=推普周"># 推普周</a><a class="tag" href="index.html?tag=新闻写作"># 新闻写作</a><a class="tag" href="index.html?tag=志愿服务"># 志愿服务</a></div>
-      <a href="index.html">← 返回文章列表</a>
-    </footer>
-  </article>
-  <nav class="post-nav" aria-label="文章翻页">
-    <a href="index0102.html"><small>← 上一篇</small>把《共产党宣言》讲成三分钟</a>
-    <a class="next" href="index.html"><small>回到列表 →</small>全部文章</a>
-  </nav>
+  <div class="page-head">
+    <a class="back" href="index.html">← 返回首页</a>
+    <p class="eyebrow">01-01 / ON THE MIC</p>
+    <h1>话筒前</h1>
+    <p>把站过台、拿过话筒、念过稿的场合整理成一条线。8 场，从校园舞台到省级赛事颁奖，
+      再到运动会播报和唐诗主题的现场赏读。</p>
+  </div>
+  <div class="timeline"><div class="tl-item"><span class="role">主持</span><h3>西北大学第九届校园舞蹈大赛</h3><p>校园舞蹈大赛</p></div><div class="tl-item"><span class="role">主持</span><h3>西北大学第十届校舞会</h3><p>校舞会</p></div><div class="tl-item"><span class="role">主持</span><h3>西北大学 2026 年毕业音乐会暨第三十六届十佳歌手大赛</h3><p>毕业音乐会 / 十佳歌手</p></div><div class="tl-item"><span class="role">主持</span><h3>第七届陕西学校团干部素质能力大赛颁奖仪式</h3><p>省级赛事颁奖</p></div><div class="tl-item"><span class="role">主持</span><h3>2026 年峡口红叶观赏季暨西北大学文化赋能乡村振兴文艺演出</h3><p>文化赋能乡村振兴</p></div><div class="tl-item"><span class="role">运动会播音员</span><h3>西北大学 2026 年田径运动会</h3><p>比赛项目、比赛成绩与比赛通知播报</p></div><div class="tl-item"><span class="role">朗诵</span><h3>西北大学唐诗文化传播研讨会</h3><p>朗诵稿件《唐时明月照我心》</p></div><div class="tl-item"><span class="role">现场赏读</span><h3>2026 年西咸新区“唐诗之都 文明有你”主题文明实践活动</h3><p>与新闻传播学院播音与主持艺术专业同学现场赏读《唐诗里的西咸》</p></div></div>
 </main>
-
-<footer class="site-footer">
-  <div class="inner">
-    <span>© 2026 白名睿 · 西北大学新闻传播学院 · 见字如面</span>
-    <span><a href="index01.html">文章归档</a> &nbsp;/&nbsp; <a href="feed.xml">RSS 订阅</a> &nbsp;/&nbsp; <a href="https://bai1971.github.io/assignment2/" target="_blank" rel="noopener">3D 版首页</a></span>
+<footer class="site-foot">
+  <div class="wrap in">
+    <span>© 2026 白名睿 · 西北大学新闻传播学院 ·《新媒体交互设计》作业 3</span>
+    <span>STUDENT ID 2025106140 · <a href="https://bai1971.github.io/assignment2/" target="_blank" rel="noopener">3D 交互版 →</a></span>
   </div>
 </footer>
 <script src="scripts/main.js"></script>
-
 </body>
 </html>
